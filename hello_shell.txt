@@ -1,0 +1,6 @@
+#!/bin/bash
+# Name:  Jalen Solis
+# Email: Jalen.solis35@myhunter.cuny.edu
+
+
+echo "Hello, Shell"
